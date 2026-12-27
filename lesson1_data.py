@@ -4,51 +4,6 @@
 """
 
 LESSON1_TITLE = "الوحدة الأولى - الدرس الأول: تركيب الذرة"
-
-ATOM_DIAGRAM_HTML = """
-<div style="background:#ffffff; border:2px solid #cbd5e1; border-radius:16px; padding:20px; margin:15px 0; text-align:center;">
-<div style="font-size:20px; font-weight:800; color:#1e3a8a; margin-bottom:15px;">رسم توضيحي لتركيب الذرة ومستويات الطاقة</div>
-
-<div style="position:relative; width:320px; height:320px; margin:0 auto; display:flex; align-items:center; justify-content:center;">
-<!-- المستوى الثالث M -->
-<div style="position:absolute; width:310px; height:310px; border:2.5px dashed #0369a1; border-radius:50%;">
-<span style="position:absolute; top:-14px; left:50%; transform:translateX(-50%); background:#ffffff; padding:0 6px; font-size:14px; font-weight:bold; color:#0369a1;">M</span>
-<div style="position:absolute; top:50%; left:-10px; transform:translateY(-50%); width:20px; height:20px; background:#2563eb; color:#ffffff; border-radius:50%; font-size:15px; font-weight:bold; line-height:20px;">-</div>
-</div>
-
-<!-- المستوى الثاني L -->
-<div style="position:absolute; width:220px; height:220px; border:2.5px dashed #0284c7; border-radius:50%;">
-<span style="position:absolute; top:-14px; left:50%; transform:translateX(-50%); background:#ffffff; padding:0 6px; font-size:14px; font-weight:bold; color:#0284c7;">L</span>
-<div style="position:absolute; top:50%; left:-10px; transform:translateY(-50%); width:20px; height:20px; background:#2563eb; color:#ffffff; border-radius:50%; font-size:15px; font-weight:bold; line-height:20px;">-</div>
-<div style="position:absolute; top:50%; right:-10px; transform:translateY(-50%); width:20px; height:20px; background:#2563eb; color:#ffffff; border-radius:50%; font-size:15px; font-weight:bold; line-height:20px;">-</div>
-<div style="position:absolute; bottom:-10px; left:50%; transform:translateX(-50%); width:20px; height:20px; background:#2563eb; color:#ffffff; border-radius:50%; font-size:15px; font-weight:bold; line-height:20px;">-</div>
-</div>
-
-<!-- المستوى الأول K -->
-<div style="position:absolute; width:135px; height:135px; border:2.5px dashed #3b82f6; border-radius:50%;">
-<span style="position:absolute; top:-14px; left:50%; transform:translateX(-50%); background:#ffffff; padding:0 6px; font-size:14px; font-weight:bold; color:#1d4ed8;">K</span>
-<div style="position:absolute; top:50%; left:-10px; transform:translateY(-50%); width:20px; height:20px; background:#2563eb; color:#ffffff; border-radius:50%; font-size:15px; font-weight:bold; line-height:20px;">-</div>
-<div style="position:absolute; top:50%; right:-10px; transform:translateY(-50%); width:20px; height:20px; background:#2563eb; color:#ffffff; border-radius:50%; font-size:15px; font-weight:bold; line-height:20px;">-</div>
-</div>
-
-<!-- النواة في المركز -->
-<div style="position:relative; width:72px; height:72px; background:#fef2f2; border:3px solid #dc2626; border-radius:50%; display:flex; flex-wrap:wrap; align-items:center; justify-content:center; padding:6px; gap:3px; z-index:5;">
-<span style="display:inline-block; width:20px; height:20px; background:#ef4444; color:#ffffff; border-radius:50%; font-size:14px; font-weight:bold; line-height:20px;">+</span>
-<span style="display:inline-block; width:20px; height:20px; background:#64748b; color:#ffffff; border-radius:50%; font-size:13px; font-weight:bold; line-height:20px;">±</span>
-<span style="display:inline-block; width:20px; height:20px; background:#64748b; color:#ffffff; border-radius:50%; font-size:13px; font-weight:bold; line-height:20px;">±</span>
-<span style="display:inline-block; width:20px; height:20px; background:#ef4444; color:#ffffff; border-radius:50%; font-size:14px; font-weight:bold; line-height:20px;">+</span>
-</div>
-</div>
-
-<!-- مفتاح الرسم -->
-<div style="margin-top:18px; display:flex; flex-wrap:wrap; justify-content:center; gap:15px; font-size:17px; font-weight:bold; color:#1e293b;">
-<span><span style="display:inline-block; width:18px; height:18px; background:#ef4444; color:#fff; border-radius:50%; text-align:center; line-height:18px; font-size:13px;">+</span> بروتون موجب (داخل النواة)</span>
-<span><span style="display:inline-block; width:18px; height:18px; background:#64748b; color:#fff; border-radius:50%; text-align:center; line-height:18px; font-size:12px;">±</span> نيوترون متعادل (داخل النواة)</span>
-<span><span style="display:inline-block; width:18px; height:18px; background:#2563eb; color:#fff; border-radius:50%; text-align:center; line-height:18px; font-size:14px;">-</span> إلكترون سالب (يدور حول النواة)</span>
-</div>
-</div>
-"""
-
 SLIDES = [
     {
         "title": "الشريحة ١: ما هي المادة؟ وتطور مفهوم الذرة",
@@ -73,7 +28,7 @@ SLIDES = [
     {
         "title": "الشريحة ٢: الرسم التوضيحي ومكونات الذرة",
         "html": f"""
-{ATOM_DIAGRAM_HTML}
+
 <table>
 <tr>
 <th>الجسيم</th>
